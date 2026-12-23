@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2651-calculate-delayed-arrival-time](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2651-calculate-delayed-arrival-time) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3280-convert-date-to-binary](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/3280-convert-date-to-binary) |
 ## Tree
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/1678-goal-parser-interpretation) |
+| [3280-convert-date-to-binary](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/3280-convert-date-to-binary) |
 ## Simulation
 |  |
 | ------- |
