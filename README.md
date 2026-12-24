@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -78,4 +79,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Greedy
+|  |
+| ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
 <!---LeetCode Topics End-->
