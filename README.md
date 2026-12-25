@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [1688-count-of-matches-in-tournament](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/1688-count-of-matches-in-tournament) |
 | [2413-smallest-even-multiple](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2413-smallest-even-multiple) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2651-calculate-delayed-arrival-time) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -84,4 +86,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
