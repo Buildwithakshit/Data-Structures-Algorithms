@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0125-valid-palindrome) |
 | [0771-jewels-and-stones](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/1678-goal-parser-interpretation) |
 | [3280-convert-date-to-binary](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/3280-convert-date-to-binary) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/Buildwithakshit/Data-Structures-Algorithms/tree/master/0125-valid-palindrome) |
 ## String Matching
 |  |
 | ------- |
